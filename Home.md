@@ -1,1 +1,1 @@
-# Welcome to the Remember the Juice Wiki
+ Remember the Juice Wiki 🍓
