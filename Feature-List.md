@@ -40,5 +40,4 @@
 
 - Animation when users delete a task
 
-- Search
-    - The ability to do a keyword search for specific tasks
+- A keyword search for searching for specific tasks
