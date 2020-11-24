@@ -17,12 +17,12 @@
         - The number of tasks the user has completed
         - The number of tasks the user still needs to complete
         - The lists the user has created
-        - Displays the time each task was created and is sorted in chronological
+        - Displays the time each task was created and is sorted in chronological order
 
 4. Search
     - The ability to do a keyword search for specific tasks
 
-6. Production README
+5. Production README
     - Brief explanation of what the app is and does
     - How to start development environment
     - Technologies used
@@ -41,4 +41,3 @@
 - The user get notifications based upon preferences or if a task has become overdue
 
 - Animation when users delete a task
-
