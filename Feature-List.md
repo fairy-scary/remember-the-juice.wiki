@@ -19,10 +19,8 @@
         - The lists the user has created
         - Displays the time each task was created and is sorted in chronological order
 
-4. Search
-    - The ability to do a keyword search for specific tasks
 
-5. Production README
+ ## Production README
     - Brief explanation of what the app is and does
     - How to start development environment
     - Technologies used
@@ -41,3 +39,6 @@
 - The user get notifications based upon preferences or if a task has become overdue
 
 - Animation when users delete a task
+
+- Search
+    - The ability to do a keyword search for specific tasks
