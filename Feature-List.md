@@ -1,31 +1,29 @@
 # Remember the Juice 🍓
 ## Features List
-1. Profile page
-    - The user has the ability to create their own profile
-    - The profile will display the lists and tasks the user has created
-2. Managing Tasks
+
+1. Managing Tasks
     - Users have the ability to
         - Create tasks
         - Delete tasks
         - Edit tasks
 
-3. Managing lists
+2. Managing lists
     - Users have the ability to
         - Make lists to categorize their tasks
         - Change the order of their lists
         - Edit each lists
 
-4. Summary
+3. Summary
     - The summary will display
         - The number of tasks the user has completed
         - The number of tasks the user still needs to complete
         - The lists the user has created
         - Displays the time each task was created and is sorted in chronological
 
-5. Search
+4. Search
     - The ability to do a keyword search for specific tasks
 
-6. Production README
+5. Production README
     - Brief explanation of what the app is and does
     - How to start development environment
     - Technologies used
