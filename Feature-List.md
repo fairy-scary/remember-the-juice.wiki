@@ -40,4 +40,5 @@
 
 - The user get notifications based upon preferences or if a task has become overdue
 
-- Animation when users delete a
+- Animation when users delete a task
+
