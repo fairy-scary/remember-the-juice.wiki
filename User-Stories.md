@@ -17,14 +17,13 @@ As an unauthorized user, I want to be able to login to the website via a form, s
     - We will use token-based auth for now
 
 ## Acceptance Criteria
-1. Given that I'm a logged-out user and
-    - When I'm on the /login route
-    - Then there will be a login form with an email and password field and a "Login" button to submit the form.
-2. When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
-    - Then at the top of the form, I will see a red message Invalid Login please try again.
-3. When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
-    - Then at the top of the form, I will see a red message Invalid Login please try again.
-4. When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
+1. Given that I'm a logged-out user and I'm on the /login route
+    - Then there will be a login form with an email and password field and a `Login` button to submit the form.
+2. When I try to fill out the form with an invalid email and password combination and press Enter or press the `Login` button
+    - Then at the top of the form, I will see a red message `Invalid Login please try again.`
+3. When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the `Login` button
+    - Then at the top of the form, I will see a red message `Invalid Login please try again.`
+4. When I try to fill out the form with a valid email and password and press press Enter or press the `Login` button
     - Then I will be redirected to the profile page at the `/user/id` route.
 5. Given that I am a logged-in user, when I refresh the homepage at the `/` route
     - Then I will still be logged in
@@ -45,7 +44,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 
 ## Acceptance Criteria
 1. Given that I'm a user who has not signed up yet and when I am on the `/signup` route
-    - There will be a signup form with an email, username, password, and confirm password field followed by a "Sign Up" button to submit the form
+    - There will be a signup form with an email, username, password, and confirm password field followed by a `Sign Up` button to submit the form
 2. When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
     - Then at the top of the form, I will see a red message `User with that email or username already exists.`
 3. When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
@@ -75,7 +74,3 @@ As a logged-in user, I want to be able to delete my own task if it is no longer 
 
 ## Completing a Task
 As a logged-in user, I want to be able to mark a task as completed. This will no longer show the task as something that neededs to be completed, but does not delete the task so that I can see all of the tasks I have finished.
-
-
-
-
