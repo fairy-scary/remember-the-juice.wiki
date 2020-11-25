@@ -41,3 +41,7 @@
 - Animation when users delete a task
 
 - A keyword search for searching for specific tasks
+
+- Reseting user password
+
+- Third party password verification

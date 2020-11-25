@@ -46,15 +46,36 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 ## Acceptance Criteria
 1. Given that I'm a user who has not signed up yet and when I am on the `/signup` route
     - There will be a signup form with an email, username, password, and confirm password field followed by a "Sign Up" button to submit the form
-2. 
+2. When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
+    - Then at the top of the form, I will see a red message `User with that email or username already exists.`
+3. When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
+    - Then at the top of the form, I will see a red message `Password must be at least 6 characters long.`
+4. When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
+    - Then I will be redirected to the user page at the `/user/id` route.
+5. Given that I am a user that just signed up
+    - When I refresh the homepage at the / route
+    - Then I will still be logged in
+## Demo User
+As a first-time user who just wants to demo `Remember The Juice`, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access `Remember The Juice` without having to go through the trouble of creating a new account.
+
+## Logout
+As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
+
+## See all the Tasks
+As a logged-in user, I want to see all my tasks that I have made in `Remember The Juice` as a list on the user page, so that I can see what I need to do.
+
+## Create a Task
+As a logged-in user, I want to create a task via a form at the top of the homepage.
+
+## Edit a Task
+As a logged-in user, I want to be able to edit my own tasks that I create, to update them as needed.
+
+## Delete a Task
+As a logged-in user, I want to be able to delete my own task if it is no longer relevant to me.
+
+## Completing a Task
+As a logged-in user, I want to be able to mark a task as completed. This will no longer show the task as something that neededs to be completed, but does not delete the task so that I can see all of the tasks I have finished.
 
 
 
 
-<!-- bonus
-
-Should this story include allowing a user to reset their password?
-Not yet -- maybe in a future story
-
-Will we allow OAuth authentication via a third party?
-Not yet -- maybe in a future story -->
