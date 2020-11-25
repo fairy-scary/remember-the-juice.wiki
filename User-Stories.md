@@ -45,9 +45,9 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 ## Acceptance Criteria
 1. Given that I'm a user who has not signed up yet and when I am on the `/signup` route
     - There will be a signup form with an email, username, password, and confirm password field followed by a `Sign Up` button to submit the form
-2. When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
+2. When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the `Sign Up` button
     - Then at the top of the form, I will see a red message `User with that email or username already exists.`
-3. When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
+3. When I try to fill out the form with a password shorter than 6 characters and press Enter or press the `Sign Up` button
     - Then at the top of the form, I will see a red message `Password must be at least 6 characters long.`
 4. When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
     - Then I will be redirected to the user page at the `/user/id` route.
