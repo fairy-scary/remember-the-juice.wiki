@@ -16,7 +16,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 - What happens if the user enters the wrong password?
     - Display the message `Invalid Login: Please try again.`
 - Should logging in use session-based or use token-based authentication?
-    - We will use session-based auth for now
+    - We will use session-based auth for now.
 
 ### Acceptance Criteria
 1. Given that I'm a logged-out user and I'm on the /login route
