@@ -1,4 +1,4 @@
-# Remember the Juice Frontend Routes 🍓
+# Remember the Juice 🍓
 
 ## /login
     Login Page

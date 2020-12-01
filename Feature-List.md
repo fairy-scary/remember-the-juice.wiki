@@ -1,4 +1,4 @@
-# Remember the Juice Features List 🍓
+# Remember the Juice 🍓
 
 1. Managing Tasks
     - Users have the ability to

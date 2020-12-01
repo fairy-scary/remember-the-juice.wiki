@@ -1,3 +1,3 @@
-# Remember the Juice Database 🍓
+# Remember the Juice 🍓
 
 ![database](./images/db1.png)
