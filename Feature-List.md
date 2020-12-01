@@ -1,5 +1,5 @@
 # Remember the Juice 🍓
-## Features List
+
 1. Managing Tasks
     - Users have the ability to
         - Create tasks
