@@ -5,4 +5,4 @@
 ### Current mock-ups :
 ![login](./images/login1.png)
 
-![home](./images/home1.png)
+![home](./images/home2.png)
