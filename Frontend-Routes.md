@@ -1,20 +1,22 @@
 # Remember the Juice 🍓
 
-## /login
-    Login Page
+## /
+    Login Page with link to Signup Page
 
-### API Routes Used
+### Routes Used
 
-    - POST /api/session
+    - POST /session
+    - Redirect to users/:id page
 
 ## /signup
     Sign Up Page
 
-### API Routes Used
+### Routes Used
 
-    - POST /api/users
+    - POST /users
+    - Redirect to users/:id page
 
-## /home
+## /users/:id
     Authentication required to access.
 
     Navigation bar, lists of tasks, task creation form, tasks summary, drop down menu for each task (edit, delete, move to list), list of lists, logout.
